@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Estrategias para mi Proyecto de Vida</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Trebuchet MS', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to bottom, #001f3f, #0077b6, #00b4d8);
+      color: white;
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background: rgba(0,0,0,0.3);
+      backdrop-filter: blur(6px);
+      border-bottom: 4px solid #90e0ef;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      color: #caf0f8;
+      text-shadow: 2px 2px 10px #000;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 1.2rem;
+      color: #e0fbfc;
+    }
+
+    .ocean {
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      overflow: hidden;
+      z-index: -1;
+    }
+
+    .bubble {
+      position: absolute;
+      bottom: -100px;
+      background: rgba(255,255,255,0.2);
+      border-radius: 50%;
+      animation: rise 12s infinite ease-in;
+    }
+
+    @keyframes rise {
+      from {
+        transform: translateY(0);
+        opacity: 1;
+      }
+      to {
+        transform: translateY(-120vh);
+        opacity: 0;
+      }
+    }
+
+    .container {
+      width: 95%;
+      max-width: 1200px;
+      margin: 40px auto;
+      background: rgba(255,255,255,0.1);
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.5);
+      backdrop-filter: blur(10px);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #ade8f4;
+      font-size: 2rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      overflow: hidden;
+      border-radius: 15px;
+    }
+
+    th,
+    td {
+      border: 2px solid rgba(255,255,255,0.4);
+      padding: 18px;
+      text-align: center;
+      vertical-align: top;
+    }
+
+    th {
+      background: rgba(0, 119, 182, 0.8);
+      color: #fff;
+      font-size: 1.1rem;
+    }
+
+    td {
+      background: rgba(255,255,255,0.08);
+      transition: 0.3s;
+    }
+
+    td:hover {
+      background: rgba(144,224,239,0.25);
+      transform: scale(1.02);
+    }
+
+    .row-title {
+      background: rgba(2, 62, 138, 0.8);
+      color: #caf0f8;
+      font-weight: bold;
+      width: 220px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      background: rgba(0,0,0,0.3);
+      color: #d9faff;
+      font-size: 1rem;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2rem;
+      }
+
+      table {
+        font-size: 0.9rem;
+      }
+
+      th,
+      td {
+        padding: 10px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="ocean">
+    <div class="bubble" style="width:20px;height:20px;left:10%;animation-duration:10s;"></div>
+    <div class="bubble" style="width:30px;height:30px;left:30%;animation-duration:15s;"></div>
+    <div class="bubble" style="width:15px;height:15px;left:50%;animation-duration:9s;"></div>
+    <div class="bubble" style="width:25px;height:25px;left:70%;animation-duration:13s;"></div>
+    <div class="bubble" style="width:18px;height:18px;left:90%;animation-duration:11s;"></div>
+  </div>
+
+  <header>
+    <h1>Estrategias para mi Proyecto de Vida</h1>
+    <p>Planificando mi futuro con metas, disciplina y motivación.</p>
+    <p>MI PROYECTO DE VIDA PERSONAL</p>
+  </header>
+
+  <div class="container">
+
+    <h2>Estrategias</h2>
+
+    <table>
+
+      <tr>
+        <th>Objetivos</th>
+        <th>A Corto Plazo</th>
+        <th>A Mediano Plazo</th>
+        <th>A Largo Plazo</th>
+      </tr>
+
+      <tr>
+        <td class="row-title">Para alcanzar mis metas</td>
+
+        <td>
+          • Estudiar diariamente y repasar lo aprendido.<br>
+          • Hacer un plan de estudio semanal.<br>
+          • Practicar la programacion almenos 1 hora diaria.<br>
+          • Organizar mi tiempo entre clases, tareas y proyectos.<br>
+        </td>
+
+        <td>
+          • Aprender sobre liderzgo y comunicacion.<br>
+          • Aplicar lo aprendido en proyectos reales.<br>
+          • Asistir a eventos , conferencias y semininarios.<br>
+        </td>
+
+        <td>
+          • Graduarme profesionalmente de la carrera de Administracion de empresas.<br>
+          • Tener estabilidad económica.<br>
+          • Cumplir mis sueños personales.<br>
+          • Invertir en mi desarrollo profesional: cursos y certificaciones.<br>
+          • Buscar empleo en empresas reconocidas.<br>
+        </td>
+      </tr>
+
+      <tr>
+        <td class="row-title">Para vencer los obstáculos</td>
+
+        <td>
+          • Evitar distracciones en redes sociales mienttras estudio.<br>
+          • Mejorar mi seguridad al hablar en publico practicando exposiciones.<br>
+          • Ser mas diciplinado con horaros y tareas<br>
+        </td>
+
+        <td>
+          • Aprender de los errores.<br>
+          • Ser constante y disciplinado.<br>
+          • No compararme con otros y enfocarme en mi progreso.<br>
+          • Tener perseverancia aunque existan dificultades.<br>
+          • Aprender a controlar el estres academico.<br>
+        </td>
+
+        <td>
+          • Superar cualquier dificultad.<br>
+          • Mantener una mentalidad positiva ante los problemas.<br>
+          • Mejorar constantemete mis habilidades profesionales.<br>
+        </td>
+      </tr>
+
+      <tr>
+        <td class="row-title">Para vencer los problemas</td>
+
+        <td>
+          • Pensar antes de actuar.<br>
+          • Si tengo dificultades economicas buscar cursos gratuitos<br>
+          • Si me atrazo en tareas, hacer un horario semanal y priorizar actividades<br>
+        </td>
+
+        <td>
+          • Tomar decisiones responsables.<br>
+          • Ahorrar dinero para continuar mis estudios<br>
+          • Mantener el equilibrio entre estudio, trabajo y vida personal.<br>
+          • Analizar los problemas y buscar soluciones viables.<br>
+        </td>
+
+        <td>
+          • Crear un fondo de ahorros para emergencias.<br>
+          • Pedir conesejos a profesionales con experiencia.<br>
+          • Evaluar las opciones y tomar desiciones informadas.<br>
+        </td>
+      </tr>
+
+    </table>
+
+  </div>
+
+  <footer>
+    Mi proyecto, Estrategias | Angel Esau Fuentes Chonay
+  </footer>
+
+</body>
+</html>
